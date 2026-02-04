@@ -7,7 +7,6 @@ In cases where I successfully validated a student's project, but the grade is 0,
 
 ![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/00.PNG)
 ![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/01.PNG)
-![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/02.PNG)
 ![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/03.PNG)
 ![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/04.PNG)
 ![alt](https://github.com/mordori/Hive-Helsinki/blob/main/doc/05.PNG)
